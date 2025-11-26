@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر O.5WT لبيع الاشتراكات الرقمية</title>
+    
+    <style>
+        /* تنسيق عام للصفحة */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            flex-direction: column; /* عرض العناصر عمودياً */
+            align-items: center;
+            padding: 30px 10px;
+            min-height: 100vh;
+            margin: 0;
+            direction: rtl; 
+            text-align: right;
+        }
+
+        /* تنسيق العنوان الرئيسي */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #333;
+            font-size: 2rem;
+            border-bottom: 3px solid #ff4500;
+            padding-bottom: 10px;
+        }
+
+        /* حاوية عرض المنتجات */
+        .products-container {
+            display: flex;
+            flex-wrap: wrap; /* للسماح للبطاقات بالانتقال لسطر جديد في الشاشات الصغيرة */
+            justify-content: center;
+            gap: 25px; /* المسافة بين البطاقات */
+            max-width: 1200px; /* لتحديد أقصى عرض للحاوية */
+        }
+
+        /* تنسيق بطاقة المنتج الرئيسية */
+        .product-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            max-width: 320px; /* تحديد عرض مناسب للبطاقة */
+            overflow: hidden;
+            padding-bottom: 20px;
+            box-sizing: border-box; /* لضمان أن العرض يشمل البادينج */
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px); /* تأثير بسيط عند المرور بالفأرة */
+        }
+
+        /* قسم الصورة/الشعار */
+        .product-image {
+            background-color: #222222; 
+            color: #ffffff;
+            padding: 20px 0;
+            text-align: center;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+        }
+        
+        /* ألوان خلفية خاصة لكل منتج */
+        .netflix .product-image { background-color: #E50914; }
+        .shahid .product-image { background-color: #17114A; }
+        .crunchyroll .product-image { background-color: #FF7000; }
+
+
+        .product-image h2 {
+            margin-top: 10px;
+            font-size: 1.4rem;
+        }
+
+        /* تنسيق التفاصيل والمميزات */
+        .product-details {
+            padding: 20px;
+        }
+
+        .product-details h3 {
+            color: #333;
+            border-bottom: 2px solid #ff4500;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .product-details ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .product-details li {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        /* قسم السعر والشراء */
+        .product-purchase {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            color: #ff4500; 
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .buy-button-link {
+            width: 100%;
+            text-decoration: none;
+        }
+
+        .buy-button {
+            background-color: #C13584; /* لون انستغرام بنفسجي */
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+            width: 100%;
+        }
+
+        .buy-button:hover {
+            background-color: #833AB4;
+        }
+
+        /* تنسيق الملاحظة الإضافية (للتواصل عبر الانستغرام) */
+        .note {
+            font-size: 0.9rem;
+            color: #777;
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            margin-top: 20px;
+            width: 90%;
+            max-width: 500px;
+        }
+        
+        .note a {
+            color: #C13584;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>متجر O.5WT للاشتراكات الرقمية</h1>
+    </div>
+
+    <div class="products-container">
+        
+        <div class="product-card netflix">
+            <div class="product-image">
+                
+
+[Image of Netflix logo]
+
+                <h2>نتفليكس بريميوم - شهر</h2>
+            </div>
+            
+            <div class="product-details">
+                <h3>مميزات الاشتراك:</h3>
+                <ul>
+                    <li>✅ جودة فائقة (4K)</li>
+                    <li>✅ شاشة خاصة بك، مع ضمان كامل</li>
+                    <li>✅ يعمل على جميع الأجهزة</li>
+                </ul>
+            </div>
+            
+            <div class="product-purchase">
+                <span class="price">21 ريال</span>
+                <a href="https://www.instagram.com/o.5wt/" target="_blank" class="buy-button-link">
+                    <button class="buy-button">تواصل للشراء</button>
+                </a>
+            </div>
+        </div>
+        
+        <div class="product-card shahid">
+            <div class="product-image">
+                
+                <h2>شاهد VIP (باقة رياضية) - 3 أشهر</h2>
+            </div>
+            
+            <div class="product-details">
+                <h3>مميزات الاشتراك:</h3>
+                <ul>
+                    <li>✅ جميع المسلسلات والأفلام الحصرية</li>
+                    <li>✅ تغطية رياضية حية (إذا كانت متوفرة في الباقة)</li>
+                    <li>✅ بدون إعلانات</li>
+                </ul>
+            </div>
+            
+            <div class="product-purchase">
+                <span class="price">25 ريال</span>
+                <a href="https://www.instagram.com/o.5wt/" target="_blank" class="buy-button-link">
+                    <button class="buy-button">تواصل للشراء</button>
+                </a>
+            </div>
+        </div>
+        
+        <div class="product-card crunchyroll">
+            <div class="product-image">
+                
+                <h2>كرنشي رول بريميوم - 6 أشهر</h2>
+            </div>
+            
+            <div class="product-details">
+                <h3>مميزات الاشتراك:</h3>
+                <ul>
+                    <li>✅ مشاهدة الأنمي الجديد بعد ساعة من البث الياباني</li>
+                    <li>✅ مشاهدة بدون إعلانات</li>
+                    <li>✅ جودة عالية HD</li>
+                </ul>
+            </div>
+            
+            <div class="product-purchase">
+                <span class="price">16 ريال</span>
+                <a href="https://www.instagram.com/o.5wt/" target="_blank" class="buy-button-link">
+                    <button class="buy-button">تواصل للشراء</button>
+                </a>
+            </div>
+        </div>
+
+    </div> <p class="note">
+        لطلب أي اشتراك أو للاستفسار، يرجى التواصل معنا عبر حسابنا في انستغرام: 
+        <a href="https://www.instagram.com/o.5wt/" target="_blank">@o.5wt</a>
+    </p>
+
+</body>
+</html>
